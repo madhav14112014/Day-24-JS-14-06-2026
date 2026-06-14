@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Zoo</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                text-align: center;
+                background-color: aliceblue;
+                padding: 30px;
+            }
+            h1 {
+                color: darkgreen;
+            }
+            #zoo {
+                border: 2px solid darkgreen;
+                width: 300px;
+                margin: 16px auto;
+                padding: 12px;
+                border-radius: 10px;
+                background-color: white;
+            }
+            .zone {
+                border: 1px solid darkgreen;
+                margin: 8px 0;
+                padding: 8px 12px;
+                border-radius: 6px;
+                text-align: left;
+            }
+            button {
+                background-color: darkgreen;
+                color: white;
+                border: none;
+                padding: 10px 24px;
+                font-size: 16px;
+                cursor: pointer;
+                border-radius: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Welcome to My Zoo</h1>
+        <p>I am going to use JS and DOM to add animals to each cage</p>
+        <div id="zoo">
+            <div class="zone">Zone 1: <span id="zone1"></span></div>
+            <div class="zone">Zone 2: <span id="zone2"></span></div>
+            <div class="zone">Zone 3: <span id="zone3"></span></div>
+            <div class="zone">Total Animals: <span id="total"></span></div>
+        </div>
+        <br>
+        <button onclick="openZoo()">Open Zoo!</button>
+        <p id="zoo-status"></p>
+        <script>
+            function openZoo (){
+                document.getElementById("zone1").innerHTML = "Lion";
+                document.getElementById("zone2").innerHTML = "Tiger";
+                document.getElementById("zone3").innerHTML = "Elephant";
+                document.getElementById("total").innerHTML = "3";
+                document.getElementById("zoo").style.backgroundColor = "lightgreen";
+                document.getElementById("zoo-status").innerHTML = document.title + " is now open!";
+                document.getElementById("zoo-status").style.color = "green";
+            }
+            
+                
+        </script>
+    </body>
+</html>
